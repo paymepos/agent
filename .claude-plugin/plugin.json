@@ -1,0 +1,22 @@
+{
+  "name": "paymepos",
+  "description": "PayMe POS (paymepos.com) payments for coding agents: card terminals, online checkout, payment links and webhooks in the Netherlands, Belgium and Germany. The agent creates its own test keys, so no account is needed. Includes the PayMe docs MCP server.",
+  "author": {
+    "name": "Payme B.V.",
+    "email": "support@paymepos.com",
+    "url": "https://www.paymepos.com"
+  },
+  "homepage": "https://www.paymepos.com/docs/guides/coding-agents",
+  "privacyPolicyUrl": "https://legal.paymepos.com/privacy.html",
+  "repository": "https://github.com/paymepos/agent",
+  "license": "MIT",
+  "keywords": [
+    "paymepos",
+    "payments",
+    "card-terminal",
+    "point-of-sale",
+    "checkout",
+    "payment-links",
+    "webhooks"
+  ]
+}
