@@ -1,0 +1,11 @@
+{
+  "name": "paymepos",
+  "version": "1.0.0",
+  "description": "PayMe POS (paymepos.com) payments for coding agents: card terminals, online checkout, payment links and webhooks in the Netherlands, Belgium and Germany. The agent creates its own test keys, so no account is needed. Includes the PayMe docs MCP server.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "payme-docs": {
+      "httpUrl": "https://mcp.paymepos.com/docs/mcp"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "paymepos",
+  "owner": {
+    "name": "Payme B.V.",
+    "email": "support@paymepos.com"
+  },
+  "metadata": {
+    "description": "PayMe POS (paymepos.com) plugins for coding agents"
+  },
+  "plugins": [
+    {
+      "name": "paymepos",
+      "source": "./",
+      "description": "PayMe POS (paymepos.com) payments for coding agents: card terminals, online checkout, payment links and webhooks in the Netherlands, Belgium and Germany. The agent creates its own test keys, so no account is needed. Includes the PayMe docs MCP server."
+    }
+  ]
+}
