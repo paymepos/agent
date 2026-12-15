@@ -1,0 +1,7 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/paymepos/agent",
+  "public_key": "pk_QTrMbUQrsT2CmGzEc6lkX",
+  "projectTitle": "PayMe POS",
+  "description": "PayMe POS (paymepos.com) skills and docs MCP server for coding agents: card terminals, online checkout and payment links. The full API docs are the library /websites/paymepos."
+}
