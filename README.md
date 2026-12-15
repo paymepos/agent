@@ -34,7 +34,6 @@ Any other MCP client: add `https://mcp.paymepos.com/docs/mcp` as a streamable HT
 | `payme` skill | Adds PayMe payments to a codebase: online checkout, payment links, point of sale, app-to-app and webhooks |
 | `payme-platform` skill | Connects software that takes payments for many businesses, such as a POS platform |
 | `payme-docs` MCP server | Six read-only tools over the public docs: the map, one guide, one operation, one webhook event, one error code and a search. It cannot see or change PayMe account data |
-| `GEMINI.md` | The same steps as the `payme` skill, for Gemini CLI |
 
 ## Try it
 
@@ -50,7 +49,7 @@ Without this plugin, one line in any agent does the same:
 
 ## Updates
 
-The skills and `GEMINI.md` are copies of the files at [www.paymepos.com/docs/agents/](https://www.paymepos.com/docs/agents/claude-skill.md). A weekly workflow opens a pull request when they change, so edit them in the docs, not here. The docs and the MCP server are always live.
+The skills are copies of [claude-skill.md](https://www.paymepos.com/docs/agents/claude-skill.md) and [platform-skill.md](https://www.paymepos.com/docs/agents/platform-skill.md) in the PayMe docs. A weekly workflow opens a pull request when they change, so edit them in the docs, not here. The docs and the MCP server are always live.
 
 More: [Use PayMe POS with a coding agent](https://www.paymepos.com/docs/guides/coding-agents) and [the PayMe map](https://www.paymepos.com/docs/llms.txt).
 

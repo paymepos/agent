@@ -16,4 +16,4 @@ jobs:
       skills: |
         claude-skill skills/payme/SKILL.md
         platform-skill skills/payme-platform/SKILL.md
-      agents-path: GEMINI.md
+      agents-path: ''
