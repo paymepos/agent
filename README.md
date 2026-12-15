@@ -35,6 +35,18 @@ Any other MCP client: add `https://mcp.paymepos.com/docs/mcp` as a streamable HT
 | `payme-platform` skill | Connects software that takes payments for many businesses, such as a POS platform |
 | `payme-docs` MCP server | Six read-only tools over the public docs: the map, one guide, one operation, one webhook event, one error code and a search. It cannot see or change PayMe account data |
 
+## What it sends where
+
+The skills and the MCP server talk only to PayMe hosts:
+
+| Host | What the agent sends | When |
+|---|---|---|
+| `mcp.paymepos.com` | Docs lookups and search terms, through the `payme-docs` MCP server | While it reads the docs |
+| `www.paymepos.com` | Requests for the docs map, a guide or the OpenAPI document | While it reads the docs without the MCP server |
+| `api.paymepos.dev` | The sign-up of a test client or test partner (an app name, a short app description and an optional company name), then test payments and integration status checks with the test key | While it builds and checks the integration |
+
+`api.paymepos.dev` is PayMe's test platform: it moves no real money. The skills tell the agent to leave personal data out of the sign-up and to keep the test keys in the project's `.env` or secret store. An unclaimed test client is deleted after 7 days.
+
 ## Try it
 
 Ask your agent:
